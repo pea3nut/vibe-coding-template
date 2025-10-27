@@ -1,0 +1,51 @@
+{
+    "mcpServers": {
+        "serena": {
+            "type": "stdio",
+            "command": "uvx",
+            "args": [
+                "--from",
+                "git+https://github.com/oraios/serena",
+                "serena",
+                "start-mcp-server",
+                "--enable-web-dashboard",
+                "false",
+                "--context",
+                "ide-assistant",
+                "--project",
+                "xxxxxxx"
+            ]
+        },
+        "deepwiki": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "mcp-deepwiki@latest"
+            ]
+        },
+        "lark": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "-y",
+                "@larksuiteoapi/lark-mcp",
+                "mcp",
+                "-a",
+                "xxxxxx",
+                "-s",
+                "xxxxxxx"
+            ]
+        },
+        "playwright": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "-y",
+                "@playwright/mcp@latest",
+                "--isolated",
+                "--headless"
+            ],
+            "env": {}
+        }
+    }
+}

@@ -1,0 +1,13 @@
+
+# vibe coding tools
+.claude
+.mcp.json
+.clinerules
+.clineignore
+.roo
+.roomodes
+.kilocodemodes
+
+# vibe coding runtime
+vibe/initial.md
+.serena
